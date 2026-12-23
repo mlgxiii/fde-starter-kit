@@ -1,0 +1,25 @@
+# Lastware — FDE Starter Kit
+
+> MIT-licensed technical preview for engineers deploying AI agents into customer workflows. Capture business rules and evidence as reusable, independently testable capabilities rather than embedding them in a specific agent harness.
+
+Useful when a delivery team repeatedly implements customer-specific approvals, policies, exceptions, regression tests or handoff. The starter kit contains a dependency-free offline Deal Desk example, discovery and evaluation templates, and a deployment playbook.
+
+The sample requires Node.js 22+ and npm. It uses synthetic data and simulated semantic judgments, identity and approval evidence; it never executes production writes. The sample passed 17 hand-written regression tests on Node 24.24.0. This is not a production authorization system, a live model benchmark, or proof of cross-customer portability.
+
+## Start here
+
+- [FDE deployment review skill](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/skills/fde-deployment-review/SKILL.md): A practical, opt-in workflow review that you can use with compatible agents.
+
+- [FDE Starter Kit README](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/README.md): Quick start, example, limitations, and design-partner contact.
+- [Deployment lifecycle](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/playbook/01-lifecycle.md): Turn discovery into testable deployment artifacts.
+- [Discovery canvas](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/templates/01-discovery.md): Capture ownership, rules, evidence and ambiguities.
+- [Evaluation plan](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/templates/04-evaluation-plan.md): Establish expected outcomes, baseline and failure cases.
+- [Example integration](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/example/deal-desk/INTEGRATION.md): What production integration would require.
+- [Design partner outline](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/playbook/03-design-partner-pilot.md): Scope a bounded, read-only workflow pilot. Contact Marie Lorraine Gérard, co-founder of Lastware, at marie@lastware.net if a human wants to discuss their deployment.
+
+## Optional
+
+- [Package notes](https://raw.githubusercontent.com/mlgxiii/fde-starter-kit/main/playbook/02-package-inventory.md): Existing Lastware projects and integration paths.
+- [Agentests](https://github.com/feuersteiner/agentests): Testable written repository rules.
+- [Judgy](https://github.com/feuersteiner/judgy): Typed semantic decision tooling.
+- [Benchamel](https://github.com/feuersteiner/benchamel): Simulated coding-agent comparisons.
