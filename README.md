@@ -6,6 +6,13 @@ A practical starter kit for forward-deployed engineers, solutions engineers and 
 
 This is a technical preview: templates plus an executable, offline reference example. Not a new harness, framework or production authorization system.
 
+## Use this kit with an AI agent
+
+- [Agent-readable index (`llms.txt`)](llms.txt): concise project facts, limits and links to the relevant documentation.
+- [FDE deployment review skill](skills/fde-deployment-review/SKILL.md): an opt-in review for agent platforms supporting the [Agent Skills format](https://agentskills.io/), or a plain Markdown checklist for any assistant. It helps teams identify rule owners, authorization boundaries, evidence and independent regression cases for one workflow.
+
+Neither file grants permissions or contacts anyone. The review does not claim the kit is a production authorization system, and it works without sharing customer secrets.
+
 ## Try it in five minutes
 
 **Requirements:** Node.js 22+ and npm. No dependencies to install, API keys, model calls, database, external writes or paid services.
