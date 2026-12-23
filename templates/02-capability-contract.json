@@ -1,0 +1,20 @@
+{
+  "schemaStatus": "proposed-draft-not-a-current-lastware-standard",
+  "id": "domain.capability",
+  "version": "0.1.0",
+  "owner": "<business owner>",
+  "purpose": "<one bounded business outcome>",
+  "inputSchemaRef": "<path>",
+  "outputSchemaRef": "<path>",
+  "policy": {"version": "<approved version>", "effectiveAt": "<ISO date>", "sourceRef": "<authoritative source>"},
+  "sources": [{"id": "<system>", "required": true, "freshness": "<limit>", "dataClass": "<classification>"}],
+  "semanticQuestions": [{"id": "<question>", "text": "<narrow question>", "uncertain": "escalate", "evidenceRequired": true}],
+  "deterministicChecks": ["<policy checks>"],
+  "permissions": {"read": [], "write": [], "approvalAuthority": "<trusted verifier>"},
+  "execution": {"defaultMode": "shadow", "idempotencyKey": "<trusted request ID>", "writeBoundary": "<customer system>", "rollback": "<approved strategy>"},
+  "failure": {"missingEvidence": "escalate", "modelUnavailable": "escalate", "invalidInput": "reject", "policyUnknown": "escalate"},
+  "evaluation": {"fixtures": "<path>", "baseline": "<reference>", "holdout": "<private path>", "releaseCriteria": "<approved gates>"},
+  "evidence": ["decisionId", "timestamp", "policyVersion", "sourceRefs", "result", "reasonCodes", "reviewer"],
+  "adapters": [],
+  "state": {"systemOfRecord": "<customer-owned system>", "retention": "<approved policy>"}
+}

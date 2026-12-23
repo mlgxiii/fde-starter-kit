@@ -1,0 +1,29 @@
+{
+  "schemaStatus": "illustrative",
+  "id": "deal-desk.recommend-discount",
+  "version": "0.1.0",
+  "policyVersion": "demo-1",
+  "mode": "shadow",
+  "inputs": [
+    "requestedDiscountBps",
+    "evidenceComplete",
+    "semanticRisk",
+    "trustedActorPermitted",
+    "trustedApprovalVerified",
+    "policyVersion"
+  ],
+  "outputs": [
+    "outcome",
+    "reasons",
+    "policyVersion",
+    "mode",
+    "writesExecuted"
+  ],
+  "semanticRiskValues": [
+    "clear",
+    "risk",
+    "unknown",
+    "refused"
+  ],
+  "writeEffects": false
+}

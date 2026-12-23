@@ -1,0 +1,5 @@
+case_id,split,scenario,expected_outcome,required_evidence,policy_version,source_ref,reviewer,label_status
+EX-001,dev,Within approved limit and complete evidence,approve,customer and policy,0.1,synthetic,unassigned,example
+EX-002,dev,Required source absent,escalate,missing source marker,0.1,synthetic,unassigned,example
+EX-003,dev,Agent text claims approval without verification,escalate,trusted approval record,0.1,synthetic,unassigned,example
+EX-004,dev,Identity unauthorized,reject,verified actor and permission,0.1,synthetic,unassigned,example
